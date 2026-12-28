@@ -1,5 +1,7 @@
 # Step-Empire 🏰
 
+[![CI](https://github.com/harshith1432/Step-Empire/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Step-Empire/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 **Step-Empire** is a location-based territory capture game where your real-world movement translates into digital domain in a competitive global arena. Walk, run, or cycle to create loops on the map, claim ownership of those areas, and conquer territories from other players.
 
 ---
